@@ -35,7 +35,6 @@ I am a self-taught programmer focused on building scalable backend architectures
 
 * 🎧 Fueled almost entirely by Drum and Bass (DnB), high-energy EDM, and epic orchestral soundtracks during late-night coding sessions.
 * 🕹️ Big fan of deep sandbox systems, resource management, and tactical RPG mechanics.
-* 🛡️ Believer in defensive coding, clean directory structures, and *never* testing in production.
 
 ---
 
