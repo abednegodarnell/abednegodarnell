@@ -2,7 +2,7 @@
 
 ### Aspiring Backend & DevOps Engineer | Indie Game Developer
 
-I am a self-taught programmer focused on building scalable backend architectures, understanding automation pipelines, and crafting immersive game worlds. Welcome to my digital workspace!
+I am a self-taught programmer focused on building scalable backend architectures, understanding automation pipelines, and crafting immersive game worlds
 
 ---
 
